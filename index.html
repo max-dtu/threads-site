@@ -17,6 +17,10 @@ a{color:var(--accent)}button{font:inherit;cursor:pointer;border:none;background:
 .site-header{padding:6px 2px 18px;margin-bottom:18px;border-bottom:1px solid var(--border)}
 .site-header h1{margin:0;font-size:1.6rem;font-weight:800;letter-spacing:-.03em}
 .site-header p{margin:6px 0 0;font-size:.86rem;color:var(--muted)}
+.site-contact{margin-top:8px;font-size:.84rem;color:var(--muted)}
+.site-contact a,.site-contact-footer a{color:var(--accent);text-decoration:none;font-weight:600}
+.site-contact a:hover,.site-contact-footer a:hover{text-decoration:underline}
+.site-contact-footer{margin-top:24px;padding-top:14px;border-top:1px solid var(--border);font-size:.84rem;color:var(--muted);text-align:center}
 .hero{display:flex;align-items:center;gap:14px;padding:18px;border-radius:16px;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px}
 .avatar{width:44px;height:44px;border-radius:999px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;flex-shrink:0}
 .hero h1{margin:0;font-size:1.25rem;letter-spacing:-.02em}.hero p{margin:2px 0 0;font-size:.82rem;color:var(--muted)}
@@ -80,6 +84,7 @@ audio{width:100%;min-width:220px;height:36px}
   <header class="site-header">
     <h1>My Threads</h1>
     <p>Published from Threads · 4 public threads</p>
+    <p class="site-contact">Feedback / Contact: <a href="mailto:wx1@outlook.dk">wx1@outlook.dk</a></p>
   </header>
   <div class="card-list"><a class="card" href="./thread-a7c3aa/">
   <div style="display:flex;align-items:center;gap:12px;min-width:0">
